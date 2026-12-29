@@ -1,0 +1,50 @@
+[
+  {
+    "satz": "(mach |es werde )?(tag|hell)",
+    "befehl": "time set day"
+  },
+  {
+    "satz": "(mach |es werde )?(nacht|dunkel)",
+    "befehl": "time set night"
+  },
+  {
+    "satz": "(mach )?(sonne|gutes wetter)",
+    "befehl": "weather clear"
+  },
+  {
+    "satz": "(mach |es soll )?regn?en?",
+    "befehl": "weather rain"
+  },
+  {
+    "satz": "gib mir (\\d+) diamanten?",
+    "befehl": "give {name} diamond $1"
+  },
+  {
+    "satz": "gib mir (\\d+) (gold|goldbarren)",
+    "befehl": "give {name} gold_ingot $1"
+  },
+  {
+    "satz": "gib mir (\\d+) (steak|steaks|essen)",
+    "befehl": "give {name} cooked_beef $1"
+  },
+  {
+    "satz": "heile? mich",
+    "befehl": "effect give {name} instant_health 1 4"
+  },
+  {
+    "satz": "ich will fliegen",
+    "befehl": "effect give {name} levitation 5 1"
+  },
+  {
+    "satz": "mach mich unsichtbar",
+    "befehl": "effect give {name} invisibility 60"
+  },
+  {
+    "satz": "mach mich schnell",
+    "befehl": "effect give {name} speed 60 2"
+  },
+  {
+    "satz": "(lass )?(es )?blitzen?",
+    "befehl": "execute at {name} run summon lightning_bolt ^ ^ ^8"
+  }
+]
